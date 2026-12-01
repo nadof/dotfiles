@@ -4,6 +4,18 @@
 
 @define-color modules_background #282828;
 
+@define-color soundcloud_idle #b8bb26;
+@define-color soundcloud_hover #98971a;
+
+#custom-soundcloud {
+  color: @soundcloud_idle;
+}
+
+#custom-soundcloud:hover {
+  color: @soundcloud_hover;
+}
+
+
 @define-color workspaces_button_off #928374;
 @define-color workspaces_button_on #fbf1c7;
 
@@ -302,4 +314,26 @@ tooltip {
 
 tooltip label {
   color: @tooltip_text;
+}
+
+* {
+    font-size: 11px;
+    min-height: 0;
+}
+
+window#waybar {
+    min-height: 0;
+}
+
+#workspaces button,
+#clock,
+#cpu,
+#memory,
+#temperature,
+#pulseaudio,
+#network,
+#battery,
+#tray {
+    padding: 0 5px;
+    margin: 0 2px;
 }

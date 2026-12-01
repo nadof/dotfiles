@@ -12,8 +12,8 @@ alias vim='nvim'
 alias minecraft='java -jar ~/games/SKlauncher-3.2.12.jar'
 
 # Define color escape sequences
-RESET="\[\e[0m\]"    # Reset color
-BOLD="\[\e[1m\]"     # Bold text
+RESET="\[\e[0m\]" # Reset color
+BOLD="\[\e[1m\]"  # Bold text
 BLACK="\[\e[30m\]"
 RED="\[\e[31m\]"
 GREEN="\[\e[32m\]"
@@ -24,7 +24,10 @@ CYAN="\[\e[36m\]"
 WHITE="\[\e[37m\]"
 
 parse_git_branch() {
-    git branch 2>/dev/null | grep '*' | sed 's/* //'
+  git branch 2>/dev/null | grep '*' | sed 's/* //'
 }
 
 PS1="[$BLUE\u@\h $CYAN\w$RESET]$MAGENTA\$(parse_git_branch | sed 's/^/  /') $YELLOW\$$RESET "
+
+# Created by `pipx` on 2026-11-03 22:21:58
+export PATH="$PATH:/home/nado/.local/bin"

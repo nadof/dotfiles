@@ -22,7 +22,7 @@ while true; do
     EMPTY=$((10 - FILLED))
 
     if [ "$muted" = "yes" ]; then
-      BAR=" " # Mute icon
+      BAR="󰖁 " # Mute icon
     else
       BAR=" " # Volume icon
     fi

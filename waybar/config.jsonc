@@ -17,8 +17,8 @@
     "orientation": "horizontal",
     "modules": [
       "hyprland/workspaces",
-      "custom/spotify",
-      "tray"
+      "tray",
+      "custom/soundcloud"
     ]
   },
   "group/group-center": {
@@ -30,7 +30,7 @@
       "custom/wl-gammarelay-temperature-aux"
     ]
   },
-  "group/group-right": {
+    "group/group-right": {
     "orientation": "horizontal",
     "modules": [
       "custom/wl-gammarelay-temperature",
@@ -40,6 +40,14 @@
       "group/group-power"
     ]
   },
+  "custom/soundcloud": {
+    "format": " {}",
+    "exec": "/usr/bin/python3 ~/.config/waybar/assets/soundcloudplayer.py --player firefox",
+    "return-type": "json",
+    "on-click": "playerctl -p firefox.instance_1_860 play-pause",
+    "on-scroll-up": "playerctl -p firefox.instance_1_860 next",
+    "on-scroll-down": "playerctl -p firefox.instance_1_860 previous"
+  },
   "custom/spotify": {
     "format": "{}",
     "exec": "/usr/bin/python3 ~/.config/waybar/assets/mediaplayer.py --player spotify",
@@ -48,6 +56,7 @@
     "on-scroll-up": "playerctl -p spotify next",
     "on-scroll-down": "playerctl -p spotify previous"
   },
+
   "tray": {
     "icon-size": 18,
     "spacing": 6

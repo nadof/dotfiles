@@ -1,0 +1,6 @@
+# Temporary files
+*.log
+*.save
+
+# Fish machine-specific variables
+fish/.config/fish/fish_variables
